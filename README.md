@@ -1,10 +1,10 @@
 <div align="center">
   <h1>Redwanul Islam Rimon</h1>
   <p>
-    <strong>Backend Engineering Intern @ Annomous &nbsp;•&nbsp; Python & Django Developer &nbsp;•&nbsp; Aspiring SOC Analyst</strong>
+    <strong>Software Engineering Student &nbsp;•&nbsp; Python & Django Backend Developer</strong>
   </p>
   <p>
-    Building clean, production-oriented backend architectures, REST APIs, and security-focused systems.
+    Focused on building clean, maintainable backend architectures, relational databases, and REST APIs.
   </p>
 
   <p>
@@ -24,10 +24,10 @@
 
 ### 🧑‍💻 About Me
 
-- 🔭 **Currently:** Working remotely as a **Backend Engineering Intern at Annomous** and pursuing my B.Sc. in Software Engineering.
-- ⚙️ **Core Focus:** Python backend development, **Django & Django REST Framework**, relational database design (**PostgreSQL & MySQL**), and clean system architecture.
-- 🛡️ **Long-Term Trajectory:** Strengthening backend engineering fundamentals while actively building security-oriented tools toward a future role in **Cybersecurity / SOC Operations**.
-- 💡 **Engineering Philosophy:** Writing maintainable, well-tested, unbloated code built from first principles.
+- ⚙️ **Core Focus:** Python backend development, **Django & Django REST Framework**, relational database design (**PostgreSQL & MySQL**), and RESTful API architecture.
+- 🎓 **Education:** Pursuing B.Sc. in Software Engineering at **Daffodil International University**.
+- 💡 **Engineering Philosophy:** Writing clean, modular, production-oriented code built from first principles.
+- 🧩 **Problem Solving:** Passionate about building practical software solutions and mastering backend system fundamentals.
 
 ---
 
@@ -46,17 +46,7 @@
 
 ---
 
-### 🚀 Featured Projects
-
-| Project | Description | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **InternTrack** | Full-featured Django internship & application tracker with strict user data isolation, clean service architecture, and 37 automated tests. | `Python` `Django` `PostgreSQL` | [Repository](https://github.com/RI-Rimon/InternTrack) |
-| **Peekko** | Interactive multiplayer hide-and-seek web game featuring solo & custom modes, dynamic bot hiding mechanics, minimap tracking, and proximity signals. | `JavaScript` `HTML5` `CSS3` | [Live Demo](https://peekko.vercel.app/) • [Repository](https://github.com/RI-Rimon/Peekko) |
-| **Hupti** | Interactive web experience deployed on Vercel with dynamic visual themes, ambient audio tracks, and responsive UI architecture. | `Web` `JavaScript` `Vercel` | [Live Demo](https://hupti.vercel.app/) • [Repository](https://github.com/RI-Rimon/Hupti) |
-
----
-
-### 📊 GitHub Activity & Metrics
+### 📊 GitHub Analytics & Contribution Graph
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.shion.dev/api?username=RI-Rimon&theme=dark&bg_color=0B0F0C&title_color=E6DFD3&text_color=B8C2BA&icon_color=34D399&border_color=222E26&include_all_commits=true" alt="GitHub Stats" />
@@ -66,6 +56,11 @@
 <div align="center">
   <br />
   <img src="https://streak-stats.demolab.com/?user=RI-Rimon&theme=dark&background=0B0F0C&ring=34D399&fire=D8CBB8&currStreakLabel=E6DFD3&border=222E26" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <br />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RI-Rimon&bg_color=0B0F0C&color=E6DFD3&line=34D399&point=D8CBB8&area=true&area_color=1A4329&hide_border=false&border_color=222E26" alt="Contribution Activity Graph" />
 </div>
 
 ---
