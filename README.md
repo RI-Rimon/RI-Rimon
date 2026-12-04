@@ -65,6 +65,3 @@
 
 ---
 
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=RI-Rimon&style=flat-square&color=1A4329&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
