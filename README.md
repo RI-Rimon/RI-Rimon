@@ -58,10 +58,7 @@
   <img src="https://streak-stats.demolab.com/?user=RI-Rimon&theme=dark&background=0B0F0C&ring=34D399&fire=D8CBB8&currStreakLabel=E6DFD3&border=222E26" alt="GitHub Streak" />
 </div>
 
-<div align="center">
-  <br />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=RI-Rimon&bg_color=0B0F0C&color=E6DFD3&line=34D399&point=D8CBB8&area=true&area_color=1A4329&hide_border=false&border_color=222E26"
-</div>
+
 
 ---
 
